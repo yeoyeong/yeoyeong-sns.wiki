@@ -1,5 +1,4 @@
-<details>
-<summary>📝 1주차 주간 회고</summary>
+📝 트러블 슈팅
 <div markdown="1">
 
 - [[🧾 WEEK 1 팀 회고록|🧾-WEEK-1-팀-회고록]]
@@ -9,4 +8,3 @@
 - [[👨🏻‍💻 WEEK 1 개인 회고록 김태훈|👨🏻‍💻-WEEK-1-개인-회고록-김태훈]]
 
 </div>
-</details>
