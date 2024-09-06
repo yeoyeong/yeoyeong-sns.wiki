@@ -73,7 +73,8 @@ export default useOnScreen;
 ```
 
 <br/>
-ImageLoader Component 작성
+
+**ImageLoader Component 작성**
 
 ```jsx
 import React, { CSSProperties, useMemo, useRef } from 'react';
@@ -121,7 +122,9 @@ export default ImageLoader;
 - **`ref={ref}`**: `ref`가 `div` 요소에 할당되어 해당 요소가 화면에 보이는지 감시합니다.
 - **`isVisible && <Image />`**: `isVisible`이 `true`일 때만 이미지가 렌더링됩니다.
 
-> **결과**
+<br />
+
+### **결과**
 
 이미지가 화면에 보일 때만 요청을 통해 이미지를 로드합니다.
 
